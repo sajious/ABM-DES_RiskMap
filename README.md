@@ -58,10 +58,6 @@ This project was guided by:
     Dr. Motahareh Dehghan Chachkami
     Dr. Alireza Hashemi Golpayegani
 
-Contributors
-
-    Parmida Jamgohari: Key contributor in AnyLogic model development and implementation.
-
 Contact
 
 For questions, feedback, or collaborations, please contact:
